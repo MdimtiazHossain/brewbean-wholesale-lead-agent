@@ -1,5 +1,9 @@
 # Brew & Bean wholesale lead agent (Python + Claude)
 
+> **For store owners:** stop losing wholesale buyers in a busy inbox. Every inquiry is sorted hot / warm / cold in about 8 seconds, priced from your own price list, and answered with a draft you approve.
+>
+> **Tested:** 30/30 on a labeled set of 30 real-looking messages · **Built with:** Python, Claude API (tool use)
+
 An AI agent for a small online coffee store (a **demo store**, Brew & Bean Coffee Co.). It reads every message that lands in the
 wholesale inbox and, in about 8 seconds:
 
@@ -85,3 +89,18 @@ $env:BREWBEAN_MODEL = "claude-haiku-5-5"         # default is claude-opus-5-5
 - `eval/run_eval.py`: the accuracy check; `tests/`: unit tests with a fake model
 
 Built by Imtiaz H. as a portfolio project. All names, emails and businesses are made up.
+
+---
+
+### Part of the Brew & Bean AI toolkit
+
+Four AI agents built around one demo online store. All data is made up; every score comes from a test set in the repo.
+
+| Project | What it does for a store owner |
+| --- | --- |
+| [Store support agent](https://github.com/MdimtiazHossain/brewbean-store-support-agent) | Answers customers 24/7, looks up orders safely, hands hard cases to a person |
+| [Wholesale lead agent](https://github.com/MdimtiazHossain/brewbean-wholesale-lead-agent) | Sorts wholesale inquiries, prices them, drafts replies you approve |
+| [Supplier invoice agent](https://github.com/MdimtiazHossain/brewbean-supplier-invoice-agent) | Reads supplier invoices, catches overcharges and duplicates before you pay |
+| [Store assistant for Claude (MCP)](https://github.com/MdimtiazHossain/brewbean-store-mcp) | Ask Claude about orders, stock and sales in plain English |
+
+Want one of these for your store? Contact Imtiaz H. on Upwork or Fiverr.
