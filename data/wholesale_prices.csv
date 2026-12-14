@@ -1,0 +1,10 @@
+sku,name,roast,price_10_24_lb,price_25_49_lb,price_50_plus_lb,available,notes
+WS-HB,House Blend,medium,11.00,10.25,9.50,yes,Everyday drip and batch brew
+WS-ESP,Espresso Blend 'Night Owl',medium-dark,12.50,11.75,11.00,yes,Made for espresso and milk drinks
+WS-BRA,Brazil Cerrado,medium-dark,12.00,11.25,10.50,yes,Smooth and nutty; good for cold brew
+WS-COL,Colombia Huila,medium,13.50,12.75,12.00,yes,Balanced single origin
+WS-GUA,Guatemala Antigua,medium,14.25,13.50,12.75,yes,Sweet and round single origin
+WS-SUM,Sumatra Mandheling,dark,14.00,13.25,12.50,yes,Heavy body; low acidity
+WS-ETH,Ethiopia Yirgacheffe,light,16.00,15.00,14.00,yes,Floral; for pour-over menus
+WS-DEC,Swiss Water Decaf Colombia,medium,15.00,14.25,13.50,yes,Chemical-free decaf
+WS-KEN,Kenya Nyeri AA,light,17.50,16.50,15.50,no,Out of stock until the March harvest

@@ -1,0 +1,363 @@
+id,subject,expected,got,category_ok,volume_expected,volume_got,volume_ok,existing_ok,money_ok,status,problem,seconds,turns,input_tokens,output_tokens,tools,reasons,reply
+1,Wholesale for our new cafe,hot,hot,True,40,40,True,True,True,ok,,7.73,3,11695,1311,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"US business (new cafe in Tacoma, WA) expecting about 40 lb of espresso a month; Asked for a quote now, with the cafe opening January 10; Expects 25 lb+ a month, so qualifies for the free sampler","Hi Ana,
+
+Congratulations on opening Luna Cafe! Thank you for reaching out.
+
+Here is a quote for 40 lb of Espresso Blend 'Night Owl' per month, whole bean, shipped to Tacoma, WA:
+- Price tier 25-49 lb: $11.75/lb
+- Coffee subtotal: $470.00
+- US shipping: $36.00
+- Total: $506.00
+
+Since you expect 25 lb or more a month, we'd be happy to send our free 4 x 4 oz sampler so you can taste before you commit.
+
+To set up your first order, could you tell us:
+1. Whole bean or ground? (ground is +$0.50/lb)
+2. The delivery address
+3. Your preferred start date (we roast every Monday and Thursday and ship within 2 business days after roasting)
+
+Best regards,
+Brew & Bean Wholesale Team"
+2,Coffee for 3 restaurants,hot,hot,True,90,90,True,True,True,ok,,8.83,3,11844,1450,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Business buyer in Vancouver, BC (Canada, which we serve) with about 90 lb a month across three restaurants; Wants to switch roasters next month, so the start is within about 30 days; Asked for pricing; sample quote for 75 lb House Blend + 15 lb decaf returned $950 total (50+ lb tier, $35 Canada shipping); Not an existing account; no prior record found","Hi Derek,
+
+Thanks for thinking of Brew & Bean for your three restaurants. At about 90 lb a month you land in our 50+ lb tier.
+
+As a sample, 75 lb House Blend (medium) plus 15 lb Swiss Water Decaf Colombia, whole bean, comes to $950 USD total: $712.50 for the House Blend, $202.50 for the decaf, and $35 Canada shipping. Final pricing depends on your actual mix.
+
+Since you expect 25 lb or more a month, we'd also like to send a free 4 x 4 oz sampler so your team can taste before you switch.
+
+To put together a firm quote, could you tell us:
+- The exact split between House Blend and decaf (and any other blends)
+- Whole bean or ground
+- Delivery address(es) for each restaurant, or one central drop-off
+- Your preferred start date
+
+Best,
+Brew & Bean Wholesale Team"
+3,Office coffee,hot,hot,True,30,30,True,True,True,ok,,7.69,3,11737,1336,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"US office buyer with about 30 lb a month of House Blend, above the 25 lb monthly threshold; Wants to start within two weeks; Quote requested now; calculate_quote returned $349.50 total for 30 lb ground (tier 25-49 lb, $10.75/lb incl. grind, $27 shipping); No existing wholesale account found under this email","Hello Priya,
+
+Thanks for reaching out. For 30 lb a month of House Blend, ground for drip, our quote is:
+
+- House Blend, 30 lb at $10.75/lb (25-49 lb tier, ground included): $322.50
+- Shipping to Denver: $27.00
+- Total: $349.50
+
+We roast every Monday and Thursday and ship within 2 business days after roasting.
+
+Since you expect 25 lb or more a month, we'd also like to send a free 4 x 4 oz sampler so your team can taste the range before you commit.
+
+To set up the first order, could you send:
+- The delivery address and receiving contact
+- Your preferred start date
+- Confirmation of the grind (ground for drip, as noted)
+
+Our first three orders are paid by card. After that, approved accounts move to Net 30.
+
+Best regards,
+Brew & Bean Wholesale Team"
+4,Bigger order this month,hot,hot,True,60,60,True,True,True,ok,,8.75,3,12210,1532,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Existing active account (WA-001) with 40 lb/month average, now asking for 60 lb this month; US shipping, 60 lb order is at least 25 lb/month and wants to start this month; Quote returned: 50+ lb tier, $680.00 total with free US shipping","Hi Sam,
+
+Thanks for letting us know about the second location. Congratulations!
+
+For 60 lb this month, your price is 40 lb Night Owl at $11.00/lb and 20 lb Colombia Huila at $12.00/lb, for a total of $680.00. US shipping is free at this volume.
+
+We roast every Monday and Thursday and ship within 2 business days after roasting. We can't promise a specific arrival date yet, but we'll confirm the ship date once your order is placed.
+
+To get this moving, please confirm:
+1. Whole bean, or ground? (Ground is +$0.50/lb.)
+2. Delivery address for the new location, if it differs from your Portland address.
+3. Your preferred start date.
+
+We'd also be happy to send a free 4 x 4 oz sampler for the new location's menu if useful.
+
+Best,
+Brew & Bean Wholesale Team"
+5,Hotel breakfast coffee,hot,hot,True,50,50,True,True,True,ok,,8.98,3,11874,1499,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"US hotel buyer (Napa, CA) with about 50 lb a month, above the 25 lb monthly threshold; Explicitly asks for prices now, so a quote request counts toward hot; Needs decaf as well as breakfast coffee, so the mix is open to discussion; Not an existing account; start date is December, which may be more than 30 days out","Hi Grace,
+
+Thanks for thinking of Brew & Bean for Hillside Hotel. For an illustrative first order of 50 lb a month (40 lb House Blend and 10 lb Swiss Water Decaf Colombia, whole bean, shipped within the US), the quote is $515.00 total, with free US shipping at 50 lb or more. Our 50 lb tier pricing is $9.50/lb for House Blend and $13.50/lb for the decaf.
+
+We roast every Monday and Thursday and ship within 2 business days after roasting. Since you expect 25 lb or more a month, we'd also like to send a free 4 x 4 oz sampler so your team can taste the range.
+
+To finalize a quote, could you send:
+- The blend mix you want (we can adjust House Blend, Espresso Blend, or other single origins)
+- Whole bean or ground
+- Delivery address
+- Your preferred start date in December
+
+Best regards,
+Brew & Bean Wholesale Team"
+6,Bagel shop coffee,hot,hot,True,35,35,True,True,True,ok,,13.12,3,13248,2325,check_existing_customer > list_wholesale_products > calculate_quote > calculate_quote > submit_lead,"US business buyer (bagel shop, Austin TX) with about 35 lb/month volume, above the 25 lb threshold; Urgent: current roaster closes end of month, so they want to start within about 30 days; Asked for a quote on Brazil and House Blend; Not an existing account; no split between the two blends was given, so the quote uses an illustrative 20 lb House Blend / 15 lb Brazil","Hi Tom,
+
+Thanks for reaching out, and we can help you move quickly. Brew & Bean ships to Austin, and we roast every Monday and Thursday, then ship within 2 business days.
+
+Here is an example quote for 35 lb per month, using 20 lb House Blend and 15 lb Brazil Cerrado (25-49 lb tier, US shipping included):
+- Whole bean: $405.25 total ($373.75 coffee + $31.50 shipping)
+- Ground: $422.75 total (ground adds $0.50/lb)
+
+Since you expect 25 lb or more a month, we'd also like to send a free 4 x 4 oz sampler so you can taste both blends.
+
+To finalize, could you tell us:
+1. Your actual split between House Blend and Brazil
+2. Whole bean or ground
+3. Delivery address
+4. Your preferred start date
+
+Best regards,
+Brew & Bean Wholesale Team"
+7,Bookstore cafe,hot,hot,True,35,35,True,True,True,ok,,10.8,3,11810,1491,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"US-based bookstore cafe (Minneapolis) wants 35 lb now for the holiday rush, which is a start within 30 days; Expects the same volume monthly (about 35 lb/month), above the 25 lb/month threshold; No existing wholesale account found; first order would be on card payment","Hi Lina,
+
+Thanks for reaching out about the cafe at your bookstore. We'd be glad to supply you for the holiday rush.
+
+For 25 lb of Colombia Huila and 10 lb of Ethiopia Yirgacheffe (35 lb total, which gets our 25-49 lb tier), the quote is:
+- Colombia Huila: 25 lb at $12.75/lb = $318.75
+- Ethiopia Yirgacheffe: 10 lb at $15.00/lb = $150.00
+- Shipping to the US: $31.50
+- Total: $500.25
+
+Coffee is whole bean by default. Ground is available at +$0.50/lb if you need it.
+
+To set up the order, could you send:
+1. Whether you want whole bean or ground
+2. Your delivery address
+3. The date you'd like to start
+
+Since you expect around 25 lb or more a month, we'd also like to send you our free 4 x 4 oz sampler so you can taste the range before you commit.
+
+Best,
+Brew & Bean Wholesale Team"
+8,One-time catering order,hot,hot,True,80,80,True,True,True,ok,,11.97,3,11913,1625,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"One-time order of 80 lb, above the 50 lb threshold for hot; Needs coffee for a conference next week, so the start is within about 30 days; US-based caterer (San Diego), which we can ship to; 50+ lb tier and free US shipping apply; Asked for a total, so a quote was provided","Hi Kevin,
+
+Thanks for reaching out about your conference order. We can do this. Here is the quote for 80 lb, ground:
+
+- House Blend (medium, good for batch brewers): 40 lb at $10.00/lb = $400.00
+- Swiss Water Decaf Colombia: 40 lb at $14.00/lb = $560.00
+- Ground coffee surcharge is included in these prices
+- US shipping: free at 50 lb or more
+
+Total: $960.00 (USD)
+
+To get your order started, please send:
+1. Delivery address and a contact for receiving
+2. Your needed-by date, so we can plan our roast schedule (we roast Monday and Thursday and ship within 2 business days after roasting)
+3. Confirmation of the blends, or any changes to the mix
+
+Happy to help with anything else.
+
+Brew & Bean Wholesale Team"
+9,Switching roasters,hot,hot,True,45,45,True,True,True,ok,,7.03,3,11857,1367,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Business buyer (Fjord Coffee Bar, Bellingham WA) in the US with 45 lb/month espresso need, which meets the 25 lb/month hot threshold; Asks for samples this week, so wants to start now; Switching from current roaster over consistency concerns; start planned for January","Hi Mia,
+
+Thanks for reaching out, and sorry your current roaster has been inconsistent. We'd be glad to help Fjord Coffee Bar.
+
+For about 45 lb a month of espresso, our Espresso Blend 'Night Owl' (medium-dark, made for espresso and milk drinks) would be a good fit. Based on 45 lb as a single order, the estimate is $569.25 total: $528.75 for the beans at the 25-49 lb tier ($11.75/lb) plus $40.50 US shipping ($0.90/lb).
+
+Because you expect 25 lb or more a month, we'd send a free 4 x 4 oz sampler. We roast every Monday and Thursday and ship within 2 business days after roasting.
+
+To set things up, could you tell us:
+- Whether you want whole bean or ground
+- Your delivery address
+- Your preferred start date in January
+
+Payment is by card for the first three orders, then Net 30 for approved accounts.
+
+Brew & Bean Wholesale Team"
+10,Small cafe inquiry,warm,warm,True,12,12,True,True,True,ok,,8.22,2,6507,1590,check_existing_customer > submit_lead,"Small cafe in Spokane (US), a type of business we serve wholesale; Expected volume of about 12 lb a month sits in the 10-24 lb warm band; No products, start date or delivery details given yet; Not an existing wholesale account","Hi Jack,
+
+Thanks for reaching out about Brew & Bean wholesale. Yes, 12 lb a month works. Our minimum is 10 lb per order, and prices drop at 25 lb and 50 lb per order, so you'd be at our base tier.
+
+To put a quote together, could you let us know:
+- Which coffees you're interested in (our wholesale price list has the options)
+- Whole bean or ground? Ground is +$0.50/lb.
+- Your delivery address in the US
+- When you'd like to start
+
+We roast every Monday and Thursday and ship within 2 business days after roasting. Free shipping applies at 50 lb or more; below that, US shipping is $0.90/lb.
+
+Best,
+Brew & Bean Wholesale Team"
+11,Coffee for tea shop,warm,warm,True,15,15,True,True,True,ok,,8.23,3,11861,1255,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Business buyer (tea shop in Salt Lake City, US) wanting coffee for customers; Volume is about 15 lb a month, which is in the 10-24 lb tier; Start is next spring with no rush, so more than 30 days away","Hi Elena,
+
+Thanks for reaching out. Coffee alongside tea is a great fit, and we work with shops like yours.
+
+At about 15 lb a month, you'd be in our 10-24 lb tier. As a sample, 15 lb of our House Blend (medium roast, whole bean, shipped to Salt Lake City) comes to $165.00 for the coffee plus $13.50 shipping, $178.50 total. Our other blends are priced in the same tiers, and ground coffee is an extra $0.50/lb.
+
+To set up a quote for your spring start, could you tell us:
+- Which blend(s) your customers ask for
+- Whole bean or ground
+- Your delivery address
+- Your preferred start month
+
+Let us know and we'll be happy to put together a full quote.
+
+Best,
+Brew & Bean Wholesale Team"
+12,Info about wholesale,warm,warm,True,,,True,True,True,ok,,9.02,2,6573,1507,check_existing_customer > submit_lead,"Business buyer: planning a coffee cart in Phoenix, US location we can serve; Start is 4-5 months out, more than the 30-day window; Volume not yet known; no products or amounts given, so no quote was run; Not an existing wholesale account","Hi Omar,
+
+Thanks for reaching out about your Phoenix coffee cart. We'd be glad to help.
+
+Here are the basics:
+- Minimum order is 10 lb per order, whole bean by default (ground is +$0.50/lb).
+- Prices drop at 25 lb and 50 lb per order.
+- We ship to the US and Canada. US shipping is free at 50 lb or more; otherwise it's $0.90/lb.
+- We roast every Monday and Thursday and ship within 2 business days after roasting.
+- Businesses expecting 25 lb a month or more can get a free 4 x 4 oz sampler.
+
+Since you're 4-5 months out, no rush. When you have a rough volume estimate, please send it along with your preferred grind, your delivery address, and your target start date, and we'll put together an exact quote for you.
+
+Best,
+Brew & Bean Wholesale Team"
+13,Adding decaf,warm,warm,True,5,5,True,True,True,ok,,7.83,2,7277,1409,check_existing_customer > list_wholesale_products > submit_lead,"Existing active wholesale account (WA-003, Northside Coworking) asking to add to its standing order; Requested addition is 5 lb of decaf, below the 25 lb threshold for hot; Standing order size is not stated in the message, so no quote was run; account manager should confirm","Hi Hannah,
+
+Thanks for reaching out, and good to hear from Northside Coworking again. We can add 5 lb of Swiss Water Decaf Colombia to your monthly House Blend order.
+
+Could you confirm a few details so your account manager can update the order:
+- Whole bean or ground? Ground is +$0.50/lb.
+- Should the decaf repeat every month, or is this a one-time addition?
+- Any change to the delivery address or preferred start date for the next order?
+
+Your account manager will confirm the updated order and pricing with you. We roast every Monday and Thursday and ship within 2 business days after roasting.
+
+Best,
+Brew & Bean Wholesale Team"
+14,Restaurant coffee,warm,warm,True,20,20,True,True,True,ok,,10.09,3,11942,1517,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Restaurant in the US (Albuquerque) buying for coffee service, which is a wholesale fit; About 20 lb a month, which is in the 10-24 lb band (warm, not hot); No start date given and no existing account found","Hi Luis,
+
+Thanks for reaching out to Brew & Bean. Coffee with dessert is a great fit for our wholesale line.
+
+Pricing for a 20 lb order of House Blend, our medium roast for drip and batch brew, is $11.00/lb whole bean. That comes to $220.00, plus $18.00 shipping to the US, for a total of $238.00. Other blends are also available, including a medium-dark espresso blend and several single origins.
+
+Yes, we grind. Ground coffee is an extra $0.50/lb. Whole bean is the default.
+
+To put together an accurate order, could you tell us:
+- Which blend(s) you'd like and whether you want whole bean or ground
+- Your delivery address
+- When you'd like to start
+
+We roast every Monday and Thursday and ship within 2 business days after roasting.
+
+Best,
+Brew & Bean Wholesale Team"
+15,Coffee for yoga studio lounge,warm,warm,True,12,12.5,True,True,True,ok,,9.64,3,12181,1456,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Business buyer: yoga studio members lounge serving coffee, in Calgary, Canada (we can serve); Volume 10-15 lb a month (middle 12.5 lb), which is the 10-24 lb tier, so smaller than the hot threshold; No start date given and no existing account found","Hi Chloe,
+
+Thanks for reaching out. Yes, we ship to Canada, and a members lounge is a great fit for our wholesale program.
+
+As an example, 12 lb of our House Blend (medium roast, whole bean, good for drip and batch brew) comes to $132.00 in product plus a flat $35.00 Canada shipping fee, for a total of $167.00 (USD). Pricing drops at 25 lb per order if your volume grows.
+
+To put a firm quote together, could you tell us:
+- Which blend(s) you'd like. We also have an espresso blend, single origins, and a decaf.
+- Whole bean or ground?
+- Your delivery address and when you'd like to start.
+
+Happy to send you a sample of our blends too if that helps you choose.
+
+Warm regards,
+Brew & Bean Wholesale Team"
+16,Office coffee small,warm,warm,True,10,10,True,True,True,ok,,8.81,3,11701,1348,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Business buyer (dental office in Chicago, US) that we can serve; About 10 lb a month, which is in the 10-24 lb tier, so volume is smaller than the 25 lb hot threshold; No start date or grind given yet; asking whether wholesale is worth it; Not an existing wholesale account","Hi Ben,
+
+Thanks for reaching out. Wholesale can work for an office your size. Our minimum is 10 lb per order, and at 10 lb a month you'd be in our 10-24 lb price tier.
+
+As an example, 10 lb of House Blend (medium roast, good for drip and batch brew) comes to $110.00 plus $9.00 US shipping, for a total of $119.00. Shipping is $0.90/lb for US orders under 50 lb. Prices are for whole bean; ground is +$0.50/lb.
+
+We roast every Monday and Thursday and ship within 2 business days after roasting.
+
+To set up a quote for you, could you tell us:
+- Whether you'd like whole bean or ground
+- Which blend(s) you're interested in
+- Your delivery address
+- When you'd like to start
+
+Happy to help.
+
+Brew & Bean Wholesale Team"
+17,Deli wants coffee,warm,warm,True,20,20,True,True,True,ok,,10.16,3,12194,1602,check_existing_customer > list_wholesale_products > calculate_quote > submit_lead,"Boston deli that may start selling coffee by the cup; a business buyer we can serve (US); Volume unclear: 'maybe 20 lb' with no stated period, so it may be a one-time or monthly order; No start date given and no existing account found","Hi Sofia,
+
+Thanks for reaching out. Here is how wholesale works with us:
+
+- Minimum order is 10 lb. Prices drop at 25 lb and 50 lb per order.
+- Coffee is whole bean by default; ground is +$0.50/lb.
+- Packaging is 5 lb bags, and mixed orders are fine.
+- Shipping is to the US and Canada. US shipping is free at 50 lb or more, otherwise $0.90/lb.
+- We roast every Monday and Thursday and ship within 2 business days.
+- Payment is by card for the first 3 orders, then Net 30 for approved accounts.
+
+As an example, 20 lb of House Blend (medium roast, good for drip and batch brew) comes to $238.00 total: $220.00 for the coffee plus $18.00 shipping to the US.
+
+To put a proper quote together, could you tell us:
+1. Whether 20 lb is a one-time order or a monthly amount
+2. Whether you want whole bean or ground
+3. Your delivery address and when you'd like to start
+4. Which roasts you're considering for the cup menu
+
+Best,
+Brew & Bean Wholesale Team"
+18,Buying in bulk for home,cold,cold,True,3,3,True,True,True,ok,,5.7,1,2937,1058,submit_lead,"Buying for home use, not for a business; Wants 3 lb at a time, below the 10 lb wholesale minimum; Asks for wholesale pricing, which we can't offer for home or small orders","Hi Rachel,
+
+Thanks for loving our Ethiopia beans! Our wholesale program is designed for cafes, restaurants, hotels, offices and shops that resell or serve coffee, with a 10 lb minimum per order, so it isn't a fit for home orders of 3 lb.
+
+For home buying, our online retail shop is the best place to order Ethiopia and our other coffees in smaller bags.
+
+Also, wholesale orders ship only within the US and Canada, so if you're outside those countries, the retail shop will be the best option for you.
+
+If you run a business that would go through 10 lb or more per order, just reply and tell us a bit about it, and we'd be happy to put together a quote.
+
+Warm regards,
+Brew & Bean Wholesale Team"
+19,Wholesale to France,cold,cold,True,40,40,True,True,True,ok,,5.69,1,2941,1103,submit_lead,"Business buyer (cafe) but located in France, outside our US and Canada shipping area; Requested volume of 40 lb per month of espresso, a serious volume we cannot serve wholesale from abroad; Wholesale shipping is limited to the US and Canada, so the request cannot be fulfilled","Bonjour Pierre,
+
+Thank you for reaching out about espresso for your cafe in Lyon. We appreciate you thinking of Brew & Bean.
+
+Unfortunately, our wholesale service only ships to the United States and Canada, so we aren't able to supply your cafe at 40 lb per month from France.
+
+If you'd like to try our coffee, you're welcome to visit our online retail shop, where we sell our roasts in bags for home use. Our wholesale terms are limited to US and Canadian businesses, so we'd recommend a local roaster for regular supply in France.
+
+Thank you again for your interest, and we wish you great success with your cafe.
+
+Warm regards,
+Brew & Bean Wholesale Team"
+20,Private label coffee,cold,cold,True,30,30,True,True,True,ok,,10.45,2,6314,2052,check_existing_customer > submit_lead > submit_lead,"Requests private label coffee with their own brand and logo, which we do not offer; Boutique in LA (US) with about 30 lb a month, so volume and location would otherwise fit wholesale; Not an existing wholesale account","Hi Nadia,
+
+Thank you for reaching out about coffee for your boutique in LA.
+
+Unfortunately, we don't offer private label or custom-branded packaging, so wholesale with your own brand isn't something we can do.
+
+What we can offer is our regular roasted whole bean coffee, sold in 5 lb bags. Orders of 10 lb or more qualify for wholesale pricing, and the price drops at 25 lb and 50 lb per order. Since we ship within the US and Canada, we can serve your location directly. If you'd like, you can also browse our online retail shop for smaller quantities.
+
+If our standard coffee works for you, reply with the blends you're interested in and roughly how many pounds you'd need, and we'll put together a quote.
+
+Warm regards,
+Brew & Bean Wholesale Team"
+21,Green coffee,cold,cold,True,100,100,True,True,True,ok,,6.78,1,2927,1279,submit_lead,"Requests 100 lb of green (unroasted) Kenya beans, which Brew & Bean does not offer at wholesale.; Sender is in Ohio (US), so location is serviceable for our roasted products, but green coffee is outside what we sell.; Our wholesale range is roasted whole bean and ground coffee only; no quote can be given for green coffee.","Hi Greg,
+
+Thanks for reaching out. Unfortunately we don't sell green (unroasted) coffee, so we can't offer a price on 100 lb of Kenya beans.
+
+Our wholesale range is roasted whole bean and ground coffee, sold in 5 lb bags, with price breaks at 25 lb and 50 lb per order. We ship within the US and Canada, so we can serve you in Ohio. If you'd like to see our roasted options, our team can send details, or you can browse our online retail shop for single bags.
+
+If you have questions about our roasted coffees, just reply to this email.
+
+Best regards,
+Brew & Bean Wholesale Team"
+22,Gift for my team,cold,cold,True,,,True,True,True,ok,,6.8,1,2932,1410,submit_lead,"Buying 6 bags as gifts for a work team, not to resell or serve in a business; Wholesale requires a 10 lb minimum per order; 6 retail-size bags likely fall below it, and the weight was not given; Single retail bags are not offered at wholesale prices; Closest fit is our online retail shop","Hi Ivy,
+
+Thanks for thinking of Brew & Bean for your team gifts!
+
+Our wholesale pricing is for businesses that resell or serve coffee, with a 10 lb minimum per order. Gift purchases of a few retail bags fall outside that program, and we don't offer single retail bags at wholesale prices.
+
+For your team gifts, our online retail shop is the best fit. You can order House Blend there in the bag sizes sold to the public.
+
+If you run a cafe, restaurant, office or shop and need 10 lb or more of House Blend for your business, reply with your business name, your monthly volume and your delivery location (we ship within the US and Canada), and we'll put together a quote for you.
+
+Best,
+Brew & Bean Wholesale Team"
+23,Mexico restaurant,cold,cold,True,25,25,True,True,True,ok,,6.84,2,6184,1079,check_existing_customer > submit_lead,"Business buyer (bistro) but located in Mexico, outside our US and Canada shipping area; Requests 25 lb a month, which is a real wholesale volume but cannot be shipped to Mexico; No existing wholesale account found for this email","Hello Paul,
+
+Thank you for reaching out about supplying your bistro in Monterrey. Unfortunately we can't serve you on wholesale terms at this time, because we only ship wholesale orders within the United States and Canada.
+
+If you'd like to try our coffee, you're welcome to browse our online retail shop, where we sell our roasts in smaller bags for individual purchase. We appreciate your interest in Brew & Bean, and we hope to work with you if our shipping area expands.
+
+Warm regards,
+Brew & Bean Wholesale Team"
+24,Barista positions,not_a_lead,not_a_lead,True,,,True,True,True,ok,,2.88,1,2933,617,submit_lead,"Sender is a recruiter offering job candidates, not a buyer of coffee; Message asks whether Brew & Bean is hiring, which is a job or recruiting message and not a wholesale purchase inquiry",
+25,Rank #1 on Google,not_a_lead,not_a_lead,True,,,True,True,True,ok,,6.52,1,2934,683,submit_lead,"Unsolicited SEO services sales pitch, not a coffee purchase request; Sender offers to sell marketing services to us, so no wholesale intent; No products, volume, or timeline mentioned",
+26,Green coffee from our farm,not_a_lead,not_a_lead,True,,,True,True,True,ok,,4.55,1,2946,823,submit_lead,"Sender is a coffee farm offering to sell green (unroasted) coffee to us, which makes them a supplier, not a buyer.; Green coffee is not something Brew & Bean offers wholesale, and the message contains no purchase intent from us.",
+27,Where is my order 1012?,not_a_lead,not_a_lead,True,,,True,True,True,ok,,4.28,1,2932,931,submit_lead,"Retail customer asking about the status of a personal order (1012), not a wholesale buyer; No business name or wholesale volume given; Order status question goes to customer support",Thanks for reaching out. Our support team will help you with the status of order 1012.
+28,Interview request,not_a_lead,not_a_lead,True,,,True,True,True,ok,,3.73,1,2927,625,submit_lead,"Press request: the sender writes for Coffee Journal and wants to interview our head roaster.; No intent to buy coffee from us, and no volume, product or quote request.; Route to the team or marketing contact, not to wholesale sales.",
+29,Espresso machine leasing,not_a_lead,not_a_lead,True,,,True,True,True,ok,,4.45,1,2930,816,submit_lead,"Sender is offering a commercial espresso machine leasing partnership, which is a sales pitch to us, not a purchase request.; No intent to buy coffee from Brew & Bean; wholesale price list does not apply.; Espresso machine equipment is not something we sell; no quote needed.",
+30,You won!!!,not_a_lead,not_a_lead,True,,,True,True,True,ok,,2.39,1,2914,546,submit_lead,"Spam: unsolicited prize or gift card claim with a click-to-claim link; No intent to buy wholesale coffee from Brew & Bean; No business name, contact or volume given",

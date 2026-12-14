@@ -1,0 +1,5 @@
+account_id,business_name,contact_email,city,since,avg_monthly_lb,status
+WA-001,Maple Street Cafe,orders@maplestreetcafe.example,Portland OR,2025-03,40,active
+WA-002,Riverbend Bakery,hello@riverbendbakery.example,Eugene OR,2025-09,15,active
+WA-003,Northside Coworking,office@northsidecowork.example,Seattle WA,2026-02,20,active
+WA-004,Blue Door Diner,manager@bluedoordiner.example,Boise ID,2024-11,0,closed
