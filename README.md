@@ -101,6 +101,7 @@ Four AI agents built around one demo online store. All data is made up; every sc
 | [Store support agent](https://github.com/MdimtiazHossain/brewbean-store-support-agent) | Answers customers 24/7, looks up orders safely, hands hard cases to a person |
 | [Wholesale lead agent](https://github.com/MdimtiazHossain/brewbean-wholesale-lead-agent) | Sorts wholesale inquiries, prices them, drafts replies you approve |
 | [Supplier invoice agent](https://github.com/MdimtiazHossain/brewbean-supplier-invoice-agent) | Reads supplier invoices, catches overcharges and duplicates before you pay |
+| [WhatsApp order agent](https://github.com/MdimtiazHossain/brewbean-whatsapp-order-agent) | WhatsApp messages (Banglish too) become confirmed orders, only after the customer says yes |
 | [Store assistant for Claude (MCP)](https://github.com/MdimtiazHossain/brewbean-store-mcp) | Ask Claude about orders, stock and sales in plain English |
 
 Want one of these for your store? Contact Imtiaz H. on Upwork or Fiverr.
